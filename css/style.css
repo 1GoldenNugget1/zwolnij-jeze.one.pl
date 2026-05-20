@@ -26,15 +26,15 @@
 /* styles */
 
 .bold{
-    font-family:Abduction;
     text-align: center;
     margin: 50px;
-    font-size: xxx-large;
-    color: white;
-    
+    font-size: x-large;
 }
+
 
 body{
     background-color:teal;
+    font-family: Dotmatrix;
+    color:white;
 
 }
