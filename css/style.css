@@ -1,0 +1,40 @@
+/* fonts */
+@font-face {
+    font-family: Techno;
+    src: url(/font/nerdropol\ lattice.otf);
+}
+
+@font-face {
+    font-family: Ledlight;
+    src: url(/font/LEDLIGHT.otf);
+}
+
+@font-face {
+    font-family: Dotmatrix;
+    src: url(/font/DOTMATRI.TTF);
+}
+
+@font-face {
+    font-family: Abduction;
+    src: url(/font/abduction2002.ttf);
+}
+
+@font-face {
+    font-family:cubic;
+    src: url(/font/cubic.ttf);
+}
+/* styles */
+
+.bold{
+    font-family:Abduction;
+    text-align: center;
+    margin: 50px;
+    font-size: xxx-large;
+    color: white;
+    
+}
+
+body{
+    background-color:teal;
+
+}
