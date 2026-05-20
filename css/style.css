@@ -27,7 +27,6 @@
 
 .bold{
     text-align: center;
-    margin: 50px;
     font-size: x-large;
 }
 
@@ -41,15 +40,20 @@ body{
 
 #buttons{
     text-align: center;
+    margin-top:20px;
+    margin-bottom:10px;
 }
 
+.jez{
+    
+}
 /* buttons */
 
 
 .przycisk1 {
   font-size:15px;
   font-family:Dotmatrix;
-  width:140px;
+  width: 170px;
   height:50px;
   border-width:1px;
   color:rgba(0, 0, 0, 1);
