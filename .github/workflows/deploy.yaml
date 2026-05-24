@@ -33,6 +33,7 @@ jobs:
           sudo apt update && sudo apt install rsync -y && rsync -avz --delete \
             --filter="dir-merge,- .gitignore" \
             --filter="exclude .git/" \
+            --filter="exclude .github/" \
             -e "ssh -o StrictHostKeyChecking=accept-new" \
             ./ gh-deploy@zwolnij-jeze.one.pl:/var/www/html/zwolnij-jeze.one.pl
 
