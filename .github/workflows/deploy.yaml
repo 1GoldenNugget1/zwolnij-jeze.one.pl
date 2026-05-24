@@ -1,0 +1,41 @@
+name: CI Pipeline
+
+# Controls when the workflow will run
+on:
+  push:
+    branches: [ "main" ]
+
+  # Allows you to run this workflow manually from the Actions tab
+  workflow_dispatch:
+
+jobs:
+  build-and-test:
+    # The type of runner the job will run on
+    runs-on: ubuntu-latest
+
+    steps:
+      # Step 1: Check out the repository under $GITHUB_WORKSPACE so the job can access it
+      - name: Check out repository code
+        uses: actions/checkout@v4
+
+      - uses: webfactory/ssh-agent@v0.10.0
+        with:
+          ssh-private-key: ${{ secrets.OCI_SSH_KEY }}
+
+      - name: Add Remote Server to Known Hosts
+        run: |
+          mkdir -p ~/.ssh
+          # Replace 'your.server.ip.or.domain' with your target host
+          ssh-keyscan -H zwolnij-jeze.one.pl >> ~/.ssh/known_hosts
+
+      - name: Deploy via Rsync (Respecting Gitignore)
+        run: |
+          rsync -avz --delete \
+            --filter="dir-merge,- .gitignore" \
+            --filter="exclude .git/" \
+            -e "ssh -o StrictHostKeyChecking=accept-new" \
+            ./ gh-deploy@zwolnij-jeze.one.pl:/var/www/html/zwolnij-jeze.one.pl
+
+      - name: Reload Nginx
+        run: |
+          ssh gh-deploy@zwolnij-jeze.one.pl "sudo systemctl reload nginx"
