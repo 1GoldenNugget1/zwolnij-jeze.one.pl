@@ -26,7 +26,6 @@
 /* styles */
 
 .bold{
-    text-align: center;
     font-size: x-large;
 }
 
@@ -35,6 +34,7 @@ body{
     background-color: teal;
     font-family: Dotmatrix;
     color:white;
+    text-align: center;
 
 }
 
@@ -50,8 +50,14 @@ body{
     width: 50%;
 }
 
+#p1{
+    margin-bottom: 100px;
+    margin-top: 50px;
+}
+
 #p2{
-    margin-top:50px;
+    margin-top: 50px;
+    margin-bottom: 25px
 }
 /* buttons */
 
