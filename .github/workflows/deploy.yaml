@@ -30,7 +30,7 @@ jobs:
 
       - name: Deploy via Rsync (Respecting Gitignore)
         run: |
-          apt update && apt install rsync -y && rsync -avz --delete \
+              sudo apt update && apt install rsync -y && rsync -avz --delete \
             --filter="dir-merge,- .gitignore" \
             --filter="exclude .git/" \
             -e "ssh -o StrictHostKeyChecking=accept-new" \
