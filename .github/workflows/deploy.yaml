@@ -37,6 +37,6 @@ jobs:
             -e "ssh -o StrictHostKeyChecking=accept-new" \
             ./ gh-deploy@zwolnij-jeze.one.pl:/var/www/html/zwolnij-jeze.one.pl
 
-      - name: Reload Nginx
-        run: |
-          ssh gh-deploy@zwolnij-jeze.one.pl "sudo systemctl reload nginx"
+      # - name: Reload Nginx
+      #   run: |
+      #     ssh gh-deploy@zwolnij-jeze.one.pl "sudo systemctl reload nginx"
