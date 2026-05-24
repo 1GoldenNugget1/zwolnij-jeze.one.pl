@@ -39,4 +39,4 @@ jobs:
 
       - name: Reload Nginx
         run: |
-          ssh gh-deploy@zwolnij-jeze.one.pl "sudo systemctl reload nginx"
+          ssh gh-deploy@zwolnij-jeze.one.pl "systemctl reload nginx"
