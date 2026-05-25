@@ -29,6 +29,13 @@
     font-size: x-large;
 }
 
+.left{
+    text-align: left;
+}
+
+.right{
+    text-align: right;
+}
 
 body{
     background-color: teal;
