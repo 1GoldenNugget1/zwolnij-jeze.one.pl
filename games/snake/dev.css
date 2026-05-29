@@ -1,0 +1,35 @@
+#dupa{
+    text-align: center;
+}
+
+
+#board table {
+    border-collapse: collapse;
+}
+
+#board table td {
+    width: 20px; /* Szerokość komórki */
+    height: 20px; /* Wysokość komórki */
+    border: 1px solid black; /* Ramka komórki */
+}
+
+#title, #currScore, #scoreboard, #gameOver {
+    text-align: center;
+}
+
+#gameOver {
+    visibility: hidden;
+    font-weight: bold;
+    font-size: x-large;
+}
+
+#controls {
+    margin: 5%;
+}
+
+.controlBtn {
+    text-align: center;
+    width: 50px;
+    height: 50px;
+    border: 1px solid black;
+}
