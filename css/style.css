@@ -29,6 +29,14 @@
     font-size: x-large;
 }
 
+.left{
+    text-align: left;
+    margin-top: 58px;
+}
+
+.right{
+    text-align: right;
+}
 
 body{
     background-color: teal;
