@@ -26,14 +26,20 @@ function drawBoard() {
         boardHTML += '<tr>';
         for (let x = 0; x < width; x++) {
             let cell = ' ';
+            
             if (x === food.x && y === food.y) {
-                cell = '#';
+                cell = '🧀';
             } else {
-                snake.forEach(segment => {
-                    if (x === segment.x && y === segment.y) {
-                        cell = 'O';
+                for (let i = 0; i < snake.length; i++) {
+                    if (x === snake[i].x && y === snake[i].y) {
+                        if (i === 0) {
+                            cell = '🟢'; 
+                        } else {
+                            cell = '🔴'; 
+                        }
+                        break; 
                     }
-                });
+                }
             }
             boardHTML += `<td>${cell}</td>`;
         }
