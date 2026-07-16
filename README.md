@@ -1,1 +1,1 @@
-# Code for my simple personal website
+# Code for my  personal website
