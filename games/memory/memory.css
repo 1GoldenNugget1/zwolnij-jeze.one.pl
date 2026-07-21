@@ -1,0 +1,18 @@
+.memory-card {
+    width: 100px;
+    height: 100px;
+    background-color: #999;
+    margin: 5px;
+    display: inline-block;
+    cursor: pointer;
+    text-align: center;
+    line-height: 100px;
+    flex: 1 0 21%;
+  }
+
+#game-board {
+  display: flex;
+  flex-wrap: wrap;
+  width: 33%;
+  margin: auto;
+}
